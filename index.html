@@ -181,6 +181,12 @@ body {
       message.textContent = "";
       gate.style.display = "none";
       main.classList.add("open");
+      if (window.goatcounter && window.goatcounter.count) {
+  window.goatcounter.count({
+    path: "/main-page-opened",
+    title: "Main Page Opened"
+  });
+}
       topButton.classList.add("show");
       window.scrollTo(0, 0);
       startPetals();
